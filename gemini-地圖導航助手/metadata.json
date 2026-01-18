@@ -1,0 +1,8 @@
+{
+  "name": "Gemini 地圖導航助手",
+  "description": "一個結合 Gemini 2.5 與 Google Maps 地圖資訊的智能導航與探索工具，能根據您的當前位置推薦地點並提供詳細資訊。",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
